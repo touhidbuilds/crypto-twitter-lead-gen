@@ -1,0 +1,6 @@
+handle,followers,active_days_ago,paid_offer,monthly_access,platform,manual_payment,has_checkout,telegram_found,estimated_members,dms_open
+example_admin_one,4200,1,yes,yes,both,yes,no,yes,45,yes
+example_admin_two,9800,5,yes,yes,discord,yes,no,no,20,yes
+example_admin_three,150000,1,yes,yes,discord,no,yes,yes,500,yes
+example_admin_four,800,45,no,no,telegram,no,no,yes,0,no
+example_admin_one,4200,1,yes,yes,both,yes,no,yes,45,yes
